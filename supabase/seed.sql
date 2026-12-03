@@ -1,0 +1,1 @@
+INSERT INTO routes(title,description,event_slug,event_mode,bonno_requires_moderation,bonno_requires_voting_code) VALUES ('煩悩オークション','あなたの煩悩を言葉にしてみよう。','bonno','bonno',true,true) ON CONFLICT(event_slug) DO NOTHING;

@@ -1,0 +1,1 @@
+export function notifyDiscord(content:string):void {const url=process.env.DISCORD_WEBHOOK_URL;if(url)void fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content})}).catch(()=>{});}
